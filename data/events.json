@@ -102,7 +102,7 @@
   "age_band": "Categories on official page: Explorers 5-7, Innovators 7-10, Techies 10-15",
   "city": "Bangalore",
   "mode": "in-person",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://indianroboticsolympiad.in/",
   "source_urls": [
    "https://indianroboticsolympiad.in/"
@@ -192,7 +192,7 @@
   "age_band": "13-16",
   "city": "Online (global, teacher-submitted)",
   "mode": "online",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://education.minecraft.net/en-us/discover/velocity-prize",
   "source_urls": [
    "https://education.minecraft.net/en-us/discover/velocity-prize"
@@ -214,7 +214,7 @@
   "age_band": "8-18 (school students)",
   "city": "Online (take from school or home)",
   "mode": "online",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://www.bebras.in/register",
   "source_urls": [
    "https://www.bebras.in/register",
@@ -237,7 +237,7 @@
   "age_band": "School students up to Class 12 (no lower age limit)",
   "city": "Exam centres in ~36 cities incl. Bangalore, Chennai, Delhi NCR, Hyderabad, Mumbai, Pune, Kolkata",
   "mode": "in-person",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://www.iarcs.org.in/inoi/current.php",
   "source_urls": [
    "https://www.iarcs.org.in/inoi/current.php",
@@ -282,7 +282,7 @@
   "age_band": "Junior Grades 6-8, Senior Grades 9-12",
   "city": "Online rounds; finals at IIT Madras, Chennai",
   "mode": "hybrid",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://jmt.shaastra.org/",
   "source_urls": [
    "https://jmt.shaastra.org/"
@@ -597,7 +597,7 @@
   "age_band": "Ages 6-15 (Junior 6-9, Intermediate 10-12, Senior 13-15)",
   "city": "Online",
   "mode": "online",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://www.mechatronrobotics.com/junior-codemaster-championship",
   "source_urls": [
    "https://www.mechatronrobotics.com/junior-codemaster-championship"
@@ -642,7 +642,7 @@
   "age_band": "Juniors 8-12, Seniors 13-18 (age on 14 Nov 2026); solo or teams of up to 3 in the same age group",
   "city": "Online",
   "mode": "online",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://childrens-day-hackathon.dezerv.in/",
   "source_urls": [
    "https://childrens-day-hackathon.dezerv.in/"
@@ -664,7 +664,7 @@
   "age_band": "Classes 8-12 (ages approximated from classes); teams of 2-4 students plus 1 mentor teacher",
   "city": "Online registration; Grand Finale venue for 2026 not stated on official page",
   "mode": "hybrid",
-  "status": "registration-open",
+  "status": "registration-closed",
   "url": "https://cograd.in/hackathon",
   "source_urls": [
    "https://cograd.in/hackathon",
