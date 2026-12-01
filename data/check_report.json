@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "results": [
   {
    "id": "wro-india-2026",
@@ -14,7 +14,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "fll-india-2026-27",
@@ -48,12 +48,8 @@
   {
    "id": "iro-2026-inperson",
    "url": "https://indianroboticsolympiad.in/",
-   "ok": true,
-   "changed": false,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "ok": false,
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "technoxian-nrc-2026",
@@ -378,16 +374,14 @@
   {
    "id": "yuvasetu-2026",
    "url": "https://cograd.in/hackathon",
-   "ok": true,
-   "changed": false,
-   "years_seen": []
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "yuvasetu-2026",
    "url": "https://cograd.in/hackathon/register",
-   "ok": true,
-   "changed": false,
-   "years_seen": []
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "id": "ito-ico-2026-27",
@@ -461,7 +455,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027",
@@ -482,7 +476,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/faq/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027",
@@ -639,11 +633,8 @@
   {
    "id": "navyugam-2027",
    "url": "https://navyugam.com/",
-   "ok": true,
-   "changed": false,
-   "years_seen": [
-    "2027"
-   ]
+   "ok": false,
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "stem-xpert-innovation-fest-2027",
@@ -686,14 +677,21 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "apple-swift-student-challenge-2027",
@@ -728,7 +726,7 @@
    "id": "balki-robocup-hackathon-2027",
    "url": "https://www.linkedin.com/posts/balki-technologies-private-limited_robocup2027-stemeducation-robotics-activity-7524120485161447424-79lW",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -740,7 +738,6 @@
    "ok": true,
    "changed": true,
    "years_seen": [
-    "2026",
     "2027"
    ]
   },
@@ -757,7 +754,17 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "id": "airleap-cansat-2026-27",
+   "url": "https://air-leap.com/cansat",
+   "ok": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
