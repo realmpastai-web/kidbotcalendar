@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-15",
  "results": [
   {
    "id": "wro-india-2026",
@@ -14,7 +14,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "fll-india-2026-27",
@@ -79,7 +79,7 @@
    "id": "techradiance-jr-2027",
    "url": "https://techradiance.in/coding-robotics-championship-for-students/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -143,7 +143,7 @@
    "id": "avishkaar-irc-league-2026",
    "url": "https://community.avishkaar.cc/avishkaar-league-2026",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -170,7 +170,7 @@
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/icso",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -629,7 +629,7 @@
    "id": "usseo-hitl-2027",
    "url": "https://www.usseo.org/challenges/cd371f3a-627e-4377-9091-f3ceb1925ba2",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -638,11 +638,8 @@
   {
    "id": "navyugam-2027",
    "url": "https://navyugam.com/",
-   "ok": true,
-   "changed": false,
-   "years_seen": [
-    "2027"
-   ]
+   "ok": false,
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "stem-xpert-innovation-fest-2027",
@@ -682,14 +679,21 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "apple-swift-student-challenge-2027",
@@ -724,7 +728,7 @@
    "id": "balki-robocup-hackathon-2027",
    "url": "https://www.linkedin.com/posts/balki-technologies-private-limited_robocup2027-stemeducation-robotics-activity-7524120485161447424-79lW",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -753,7 +757,7 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -783,7 +787,7 @@
    "id": "techradiance-mini-humanoid-2027",
    "url": "https://techradiance.in/mini-humanoid-championship/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -925,7 +929,7 @@
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
