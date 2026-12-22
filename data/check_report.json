@@ -15,7 +15,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+   "error": "<urlopen error timed out>"
   },
   {
    "id": "fll-india-2026-27",
@@ -60,7 +60,7 @@
    "id": "technoxian-nrc-2026",
    "url": "https://worso.org/userpanel/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -301,7 +301,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -311,7 +311,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -321,7 +321,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -483,7 +483,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/faq/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027",
@@ -683,21 +683,14 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026"
-   ]
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "apple-swift-student-challenge-2027",
@@ -724,7 +717,9 @@
    "url": "https://www.sedm.in.net/page.php?name=my-discovery",
    "ok": true,
    "changed": true,
-   "years_seen": []
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "balki-robocup-hackathon-2027",
@@ -742,6 +737,7 @@
    "ok": true,
    "changed": true,
    "years_seen": [
+    "2026",
     "2027"
    ]
   },
@@ -758,7 +754,7 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -768,7 +764,7 @@
    "id": "airleap-cansat-2026-27",
    "url": "https://air-leap.com/cansat",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -872,7 +868,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -882,7 +878,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/rules/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -892,7 +888,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/tracks/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -902,7 +898,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/how-it-works/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -958,7 +954,7 @@
    "id": "curious-labs-buildathon-2026-27",
    "url": "https://learn.curiouslabs.online/buildathon",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -968,7 +964,7 @@
    "id": "curious-labs-buildathon-2026-27",
    "url": "https://learn.curiouslabs.online/buildathon/register",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
