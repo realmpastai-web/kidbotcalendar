@@ -15,7 +15,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+   "error": "<urlopen error timed out>"
   },
   {
    "id": "fll-india-2026-27",
@@ -171,7 +171,7 @@
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/icso",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
@@ -301,7 +301,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -311,7 +311,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -321,7 +321,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -639,14 +639,17 @@
   {
    "id": "navyugam-2027",
    "url": "https://navyugam.com/",
-   "ok": false,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2027"
+   ]
   },
   {
    "id": "stem-xpert-innovation-fest-2027",
    "url": "https://skill.stem-xpert.com/innovationfest2027/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2027"
    ]
@@ -683,21 +686,14 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026"
-   ]
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "apple-swift-student-challenge-2027",
@@ -723,7 +719,7 @@
    "id": "sedm-my-discovery-scratch-2026",
    "url": "https://www.sedm.in.net/page.php?name=my-discovery",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
@@ -742,7 +738,7 @@
    "id": "trl-2027-season-4",
    "url": "https://propellertechnologies.in/tamilnadu-robotics-league-2027-s4/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -761,7 +757,7 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -875,7 +871,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -885,7 +881,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/rules/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -895,7 +891,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/tracks/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -905,7 +901,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/how-it-works/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -1016,7 +1012,7 @@
    "id": "robo-linex-league-2-noida",
    "url": "https://roboticsir.com/competitions/robo-linex-league-20",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
@@ -1287,7 +1283,7 @@
    "id": "frostbyte-2027",
    "url": "https://www.frostbytehacks.org/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
