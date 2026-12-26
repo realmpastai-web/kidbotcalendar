@@ -86,7 +86,7 @@
    "https://indianroboticsolympiad.in/online"
   ],
   "notes": "Official page: online registration deadline 15 Dec 2026; video + score sheet submission by 21 Dec 2026; results first week of Jan 2027.",
-  "last_checked": "2026-12-25"
+  "last_checked": "2026-12-26"
  },
  {
   "id": "iro-2026-inperson",
@@ -949,7 +949,7 @@
    "https://navyugam.com/"
   ],
   "notes": "Official page (fetched 2026-11-09, HTTP 200): 6 tracks - Autonomous Line Follower Pro (5 Oct 2027), Robo Race & Obstacle Derby (6 Oct), Robo Soccer 2v2 (7 Oct), Rubik's Cube Speedcubing (8 Oct), Drone Race & SkyStrike (11 Oct), Innovation Expo & Science Demo (12 Oct). Registration closes 48 hours before each track (earliest 2 Oct 2027) or when capacity (150 teams) is reached, so no single registration_deadline is set. Page schedule lists National Grand Finale 18 Oct 2027, but its FAQ says the final date will be communicated to registered participants; treat the finale date as unconfirmed. Ready-made robot kits are not allowed (handmade robots only). Prize pool INR 5L+ (per page); travel and lodging are the teams' own. Page does not give an organizer legal entity; verify with the organizer before paying.",
-  "last_checked": "2026-12-25"
+  "last_checked": "2026-12-26"
  },
  {
   "id": "stem-xpert-innovation-fest-2027",
@@ -1195,7 +1195,7 @@
    "https://stemmetaverse.in/stem-competitions/bharat-builds-india-2047/"
   ],
   "notes": "Official page fetched 2026-12-02. Four categories: Creative Art, Creative Writing, Robotics & Working STEM Models (build a working model or robot solving a real problem), Design Thinking Challenge; one entry per child. Registrations opened 20 Oct 2026; submissions close 10 Jan 2027; winners announced 26 Jan 2027; Grand Finale first week of Feb 2027 (online/offline, venue TBA). Cash prizes per official page: 13-15 yrs Rs 12,000, 9-12 Rs 6,000, 6-8 Rs 2,500, 3-5 Rs 1,200. Only the robotics/STEM-model category is relevant to robotics; confirm details with the organizer.",
-  "last_checked": "2026-12-25"
+  "last_checked": "2026-12-26"
  },
  {
   "id": "techradiance-mini-humanoid-2027",
