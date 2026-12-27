@@ -1938,5 +1938,51 @@
   ],
   "notes": "Official Devpost overview and rules (read 2026-12-26 via web fetch; direct curl returned HTTP 403, as with other Devpost pages). Overview: 'Build AI tools that tackle real challenges in health, education, accessibility, and sustainability. High school students from any school are welcome.'; who can participate: ages 13 to 19 only, high school students only, team required 2 to 4 members, all countries/territories excluding standard exceptions; online; 'Submissions open soon'; Feb 6 - 13, 2027. Teams of 2-4 build an AI-powered tool shaped by the people it is meant to help; every project must involve at least one real person who experiences the problem. Four tracks: AI + Health, AI + Education, AI + Accessibility & Inclusion, AI + Sustainability & Community. Key dates (Pacific Time): registration opens Nov 22, 2026; registration closes Jan 16, 2027; build week Saturday, February 6 - Friday, February 12, 2027; submission deadline Friday, February 12, 2027, at midnight PT (end of the day) (February 13, 2027 13:30 IST); judging February 13-19, 2027; winners announced Saturday, February 20, 2027. Every team member must register on the Devpost page by January 16, 2027, with school name and official school-issued email address. Rules: open to high school students in Grades 9-12, from any school, anywhere in the world; free to enter. Submission: demo video of 3 minutes or less, written project description, public GitHub repository, team track. Prizes: total prize pool $10,200 (Grand Prize $1,500; each track 1st $1,000, 2nd $500, 3rd $300). Registration opened Nov 22, 2026 and closes Jan 16, 2027, so status registration-open; the Devpost 'Submissions open soon' label refers to project submissions, which open February 6, 2027. registration_deadline stored as the registration close date 2027-01-16. start_date and end_date are the build week. Confirm details on the official pages.",
   "last_checked": "2026-12-26"
+ },
+ {
+  "id": "usaco-2026-27",
+  "name": "USA Computing Olympiad (USACO) 2026-27 Season (online algorithmic programming contests, Bronze to Platinum)",
+  "organizer": "USA Computing Olympiad (USACO)",
+  "type": "coding",
+  "start_date": "2027-01-08",
+  "end_date": "2027-03-13",
+  "registration_deadline": null,
+  "fee": "Free (official Details/FAQ page: 'Participation is free and open to all.')",
+  "age_min": null,
+  "age_max": null,
+  "age_band": "Aimed at high-school computing students (official homepage: 'high-school computing students at all levels'); no age limit stated on the official pages checked",
+  "city": "Online (worldwide; non-USA students can take the contests, and platinum problems stay open through Mondays for non-USA students)",
+  "mode": "online",
+  "status": "registration-open",
+  "url": "https://usaco.org/",
+  "source_urls": [
+   "https://usaco.org/",
+   "https://usaco.org/index.php?page=details"
+  ],
+  "notes": "Official homepage fetched 2026-12-27 (HTTP 200): '2026-2027 Season Details - The schedule for our 2026-2027 competition season is now released.' Three online contests (bronze through platinum divisions) followed by an invitational US Open. 2026-2027 Schedule: Jan 8-11: First Contest (Jan 9, 12:00 ET for platinum, pre-register by Jan 2); Jan 29-Feb 1: Second Contest (Jan 30, 12:00 ET for platinum, pre-register by Jan 23); Feb 19-22: Third Contest (Feb 20, 12:00 ET for platinum, pre-register by Feb 13); Mar 13: US Open; May 20-29: Training Camp. Platinum-level contests are proctored for USA competitors (pre-registration at least one week in advance); 'Platinum-level problems will remain open through Mondays for those who wish to take the platinum contest in a non-proctored setting (e.g., non-USA students).' Official Details/FAQ page fetched 2026-12-27 (HTTP 200): web-based algorithmic programming contests; contests usually run four continuous hours (five for the US Open), scheduled anywhere within a Friday-to-Monday contest weekend; 'Participation is free and open to all.' 'For non-proctored contests, there is no pre-registration required to compete; all you need is an account on this site.' Divisions: Bronze, Silver, Gold, Platinum. The US Open is described as the national championship for top USA competitors, so it is not treated as open to India students. registration_deadline left unset because non-proctored contests need no pre-registration. start_date is the first contest window start; end_date is the US Open date. Online event open worldwide including India, added because no new verifiable India-specific kids' robotics/coding/Minecraft competition was found this run. Confirm details on the official pages.",
+  "last_checked": "2026-12-27"
+ },
+ {
+  "id": "mit-battlecode-2027",
+  "name": "MIT Battlecode 2027 (online programming competition; code an autonomous robot army; High School Tournament)",
+  "organizer": "MIT Battlecode (MIT)",
+  "type": "coding",
+  "start_date": "2027-01-04",
+  "end_date": "2027-01-31",
+  "registration_deadline": null,
+  "fee": "Not stated on the official pages checked",
+  "age_min": null,
+  "age_max": null,
+  "age_band": "Anyone can register and participate; High School Tournament: teams made up entirely of high school (or younger) students; teams of 1 to 4 members",
+  "city": "Online (lectures streamed; International Qualifier for teams with at least one non-US student; Final Tournament at MIT, streamed)",
+  "mode": "online",
+  "status": "registration-open",
+  "url": "https://battlecode.org/",
+  "source_urls": [
+   "https://battlecode.org/",
+   "https://battlecode.org/about.html"
+  ],
+  "notes": "Official homepage fetched 2026-12-27 (HTTP 200): BATTLECODE 2027; 'In Battlecode, your team of virtual robots will roam the screen, manage resources, and execute different offensive strategies against other teams.' 'Plan, code, and compete throughout the month of January for a chance at more than $40,000 in prizes!' Schedule: January 4 competition begins; Sprint 1 January 11 (submission deadline January 10 at midnight); Sprint 2 January 18 (submission deadline January 17 at midnight); January 23 International Qualifiers ('International teams compete for a spot in the final tournament!'); January 25 US Qualifier; January 26 Novice and High School Qualifier; January 31 Final Tournament. Register links point to https://play.battlecode.org/bc27/home (the single-page app shell loads, but the server returns HTTP 404 for that path). Official About page fetched 2026-12-27 (HTTP 200): 'Anyone can register, write a bot, create a team, and participate in scrimmage matches/rankings.' Teams may have 1 to 4 members. 'International Qualifier: Teams must consist entirely of full-time students, with at least one team member being a non-US student.' 'High School Tournament: Teams must consist entirely of high school (or younger) students. Every member must upload a resume.' Battlecode 2027 supports Java, C++ and Python. Lectures are streamed and uploaded on YouTube, with a Discord server for support, 'so fear not if you are participating remotely!' High School division prizes $1,000 / $600 / $400. No participation fee is stated on the pages checked, so fee is recorded as not stated. registration_deadline left unset because none is published on the pages checked. status registration-open because the site shows a Register link for the 2027 competition, which begins January 4, 2027. Online event open to international students including India, added because no new verifiable India-specific kids' robotics/coding/Minecraft competition was found this run. Confirm details on the official pages.",
+  "last_checked": "2026-12-27"
  }
 ]
