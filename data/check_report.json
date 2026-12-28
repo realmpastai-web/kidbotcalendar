@@ -4,8 +4,12 @@
   {
    "id": "wro-india-2026",
    "url": "https://wroindia.org/season-2026/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "wro-india-2026",
@@ -16,8 +20,12 @@
   {
    "id": "fll-india-2026-27",
    "url": "https://www.firstrobotics.co.in/first-lego-league/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "stemrobo-sil-2",
@@ -51,26 +59,42 @@
   {
    "id": "technoxian-nrc-2026",
    "url": "https://worso.org/userpanel/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "technoxian-nrc-2026",
    "url": "https://roboclub.technoxian.com/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-jr-2027",
    "url": "https://techradiance.in/coding-robotics-championship-for-students/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-hackathon-2026-27",
    "url": "https://techradiance.in/coding-robotics-championship-for-students/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "minecraft-velocity-prize-2026",
@@ -120,7 +144,7 @@
    "id": "avishkaar-irc-league-2026",
    "url": "https://community.avishkaar.cc/avishkaar-league-2026",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -136,14 +160,18 @@
   {
    "id": "ftc-india-2026-27",
    "url": "https://www.firstrobotics.co.in/first-tech-challenge/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/icso",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -272,20 +300,32 @@
   {
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "avishkaar-codequest-2026",
@@ -433,7 +473,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/registration-submission/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -590,7 +630,7 @@
    "id": "usseo-hitl-2027",
    "url": "https://www.usseo.org/challenges/cd371f3a-627e-4377-9091-f3ceb1925ba2",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -679,7 +719,7 @@
    "id": "sedm-my-discovery-scratch-2026",
    "url": "https://www.sedm.in.net/page.php?name=my-discovery",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
@@ -688,7 +728,7 @@
    "id": "balki-robocup-hackathon-2027",
    "url": "https://www.linkedin.com/posts/balki-technologies-private-limited_robocup2027-stemeducation-robotics-activity-7524120485161447424-79lW",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -727,7 +767,7 @@
    "id": "airleap-cansat-2026-27",
    "url": "https://air-leap.com/cansat",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -736,18 +776,18 @@
   {
    "id": "bharat-builds-2047-2026-27",
    "url": "https://stemmetaverse.in/stem-competitions/bharat-builds-india-2047/",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "id": "techradiance-mini-humanoid-2027",
    "url": "https://techradiance.in/mini-humanoid-championship/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "csaic-hack-ai-thon-2027",
@@ -827,7 +867,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -837,7 +877,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/rules/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -847,7 +887,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/tracks/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -857,7 +897,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/how-it-works/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -884,20 +924,31 @@
   {
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/how-to-participate/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/rules-regulations/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "curious-labs-buildathon-2026-27",
@@ -993,50 +1044,82 @@
   {
    "id": "techradiance-line-follower-2027",
    "url": "https://techradiance.in/line-follower-robot-competition/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-line-follower-2027",
    "url": "https://techradiance.in/robotics-championship/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-soccer-robot-2027",
    "url": "https://techradiance.in/soccer-robot-championship/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-soccer-robot-2027",
    "url": "https://techradiance.in/robotics-championship/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-fastest-line-follower-2027",
    "url": "https://techradiance.in/fastest-line-follower-robot-competition/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-fastest-line-follower-2027",
    "url": "https://techradiance.in/robotics-championship/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-robo-war-sumo-2027",
    "url": "https://techradiance.in/robo-war-sumo-bot-competition/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-robo-war-sumo-2027",
    "url": "https://techradiance.in/robotics-championship/",
-   "ok": false,
-   "error": "<urlopen error [Errno 101] Network is unreachable>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "wsc-2026-tech-for-good",
