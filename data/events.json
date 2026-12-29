@@ -949,7 +949,7 @@
    "https://navyugam.com/"
   ],
   "notes": "Official page (fetched 2026-11-09, HTTP 200): 6 tracks - Autonomous Line Follower Pro (5 Oct 2027), Robo Race & Obstacle Derby (6 Oct), Robo Soccer 2v2 (7 Oct), Rubik's Cube Speedcubing (8 Oct), Drone Race & SkyStrike (11 Oct), Innovation Expo & Science Demo (12 Oct). Registration closes 48 hours before each track (earliest 2 Oct 2027) or when capacity (150 teams) is reached, so no single registration_deadline is set. Page schedule lists National Grand Finale 18 Oct 2027, but its FAQ says the final date will be communicated to registered participants; treat the finale date as unconfirmed. Ready-made robot kits are not allowed (handmade robots only). Prize pool INR 5L+ (per page); travel and lodging are the teams' own. Page does not give an organizer legal entity; verify with the organizer before paying.",
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  {
   "id": "stem-xpert-innovation-fest-2027",
@@ -1352,7 +1352,7 @@
    "https://bharatolympiads.com/faqs"
   ],
   "notes": "Official BAIO pages (homepage and FAQ) fetched 2026-12-10 (HTTP 200). National AI olympiad for students in Classes 3-12 from CBSE, ICSE, State Board or International Board schools in India; students can register individually or through a partner school. Round 1 is an online, proctored MCQ test on AI literacy and computational thinking, 60 minutes: Preparatory 35 MCQs, Middle 45 MCQs, Secondary 50 MCQs. Each grade band has several Round 1 exam slots between 10 Dec 2026 and 28 Feb 2027 (for example Preparatory 12 Dec 2026 to 28 Feb 2027, Middle 18 Dec 2026 to 27 Feb 2027, Secondary 10 Dec 2026 to 25 Feb 2027). start_date and end_date are the first and last Round 1 slot. The FAQ says no coding skills are needed: it tests AI thinking and computational reasoning, not programming. Top 20% of Round 1 go to Round 2, an offline hands-on Real-World AI Challenge using a safe AI assistant; homepage mentions a Rs 51,000 top prize and teams of 1-3 for Round 2. Every student who appears for Round 1 gets a personalised AI report and a QR-verified digital certificate. The homepage timeline lists 'AI Reports & Certificates' in the 3rd week of Dec 2027, which is after its own Round 2 date (Mar 2027), so it looks like a typo. Registration deadline not stated; homepage shows 'Registrations Open'. Confirm dates and fee on the official site.",
-  "last_checked": "2026-12-28"
+  "last_checked": "2026-12-29"
  },
  {
   "id": "yai-singapore-2026-27",
