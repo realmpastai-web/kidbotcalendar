@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "results": [
   {
    "id": "wro-india-2026",
@@ -15,7 +15,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "fll-india-2026-27",
@@ -144,7 +144,7 @@
    "id": "avishkaar-irc-league-2026",
    "url": "https://community.avishkaar.cc/avishkaar-league-2026",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -301,7 +301,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -311,7 +311,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -321,7 +321,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -454,7 +454,9 @@
    "url": "https://www.ibacademy.in/rw2027/",
    "ok": true,
    "changed": true,
-   "years_seen": []
+   "years_seen": [
+    "2027"
+   ]
   },
   {
    "id": "global-appathon-2027",
@@ -471,7 +473,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/registration-submission/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -637,11 +639,8 @@
   {
    "id": "navyugam-2027",
    "url": "https://navyugam.com/",
-   "ok": true,
-   "changed": false,
-   "years_seen": [
-    "2027"
-   ]
+   "ok": false,
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "stem-xpert-innovation-fest-2027",
@@ -725,7 +724,9 @@
    "url": "https://www.sedm.in.net/page.php?name=my-discovery",
    "ok": true,
    "changed": true,
-   "years_seen": []
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "balki-robocup-hackathon-2027",
@@ -743,6 +744,7 @@
    "ok": true,
    "changed": true,
    "years_seen": [
+    "2026",
     "2027"
    ]
   },
@@ -759,7 +761,7 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -778,8 +780,12 @@
   {
    "id": "bharat-builds-2047-2026-27",
    "url": "https://stemmetaverse.in/stem-competitions/bharat-builds-india-2047/",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-mini-humanoid-2027",
@@ -1010,7 +1016,7 @@
    "id": "robo-linex-league-2-noida",
    "url": "https://roboticsir.com/competitions/robo-linex-league-20",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -1127,7 +1133,7 @@
    "id": "wsc-2026-tech-for-good",
    "url": "https://worldskillchallenge.com/experiencex",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -1136,7 +1142,7 @@
    "id": "wsc-2026-tech-for-good",
    "url": "https://worldskillchallenge.com/register",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1146,7 +1152,7 @@
    "id": "wsc-2026-tech-for-good",
    "url": "https://worldskillchallenge.com/updates",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1185,7 +1191,7 @@
    "id": "wsc-2026-tech-throttle-battlebot",
    "url": "https://worldskillchallenge.com/rc-thrill",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -1473,6 +1479,25 @@
    "url": "https://medx-hacks.devpost.com/rules",
    "ok": false,
    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "hackclub-explorables-challenge-2026-27",
+   "url": "https://explorables.hackclub.com/",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2027"
+   ]
+  },
+  {
+   "id": "hackclub-explorables-challenge-2026-27",
+   "url": "https://hourofai.org/explorables-challenge",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   }
  ]
 }
