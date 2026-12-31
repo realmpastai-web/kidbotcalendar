@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "results": [
   {
    "id": "wro-india-2026",
@@ -15,7 +15,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "fll-india-2026-27",
@@ -301,7 +301,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -311,7 +311,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -321,7 +321,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -453,7 +453,7 @@
    "id": "iba-rw-2027",
    "url": "https://www.ibacademy.in/rw2027/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2027"
    ]
@@ -483,7 +483,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/faq/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027",
@@ -686,14 +686,21 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "apple-swift-student-challenge-2027",
@@ -719,10 +726,8 @@
    "id": "sedm-my-discovery-scratch-2026",
    "url": "https://www.sedm.in.net/page.php?name=my-discovery",
    "ok": true,
-   "changed": false,
-   "years_seen": [
-    "2026"
-   ]
+   "changed": true,
+   "years_seen": []
   },
   {
    "id": "balki-robocup-hackathon-2027",
@@ -738,7 +743,7 @@
    "id": "trl-2027-season-4",
    "url": "https://propellertechnologies.in/tamilnadu-robotics-league-2027-s4/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -757,7 +762,7 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -776,8 +781,12 @@
   {
    "id": "bharat-builds-2047-2026-27",
    "url": "https://stemmetaverse.in/stem-competitions/bharat-builds-india-2047/",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-mini-humanoid-2027",
@@ -857,17 +866,14 @@
   {
    "id": "baio-2026-27",
    "url": "https://bharatolympiads.com/faqs",
-   "ok": true,
-   "changed": false,
-   "years_seen": [
-    "2026"
-   ]
+   "ok": false,
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -877,7 +883,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/rules/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -887,7 +893,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/tracks/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -897,7 +903,7 @@
    "id": "yai-singapore-2026-27",
    "url": "https://yai.sg/how-it-works/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -935,7 +941,7 @@
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/how-to-participate/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -945,7 +951,7 @@
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/rules-regulations/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
@@ -984,7 +990,7 @@
    "id": "ignite-ai-buildathon-2026",
    "url": "https://sot.upgrad.com/events/iaib",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1008,7 +1014,7 @@
    "id": "robo-linex-league-2-noida",
    "url": "https://roboticsir.com/competitions/robo-linex-league-20",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -1489,6 +1495,58 @@
    "years_seen": [
     "2026",
     "2027"
+   ]
+  },
+  {
+   "id": "sco-coding-olympiad-spring-2027",
+   "url": "https://www.schoolconnectonline.com/exam/coding",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "id": "sco-coding-olympiad-spring-2027",
+   "url": "https://www.schoolconnectonline.com/olympiadexamdate.aspx",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "id": "sco-coding-olympiad-spring-2027",
+   "url": "https://www.schoolconnectonline.com/OlympiadRegistration.aspx",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "id": "aim-school-innovation-marathon-2026-27",
+   "url": "https://aimapp2.aim.gov.in/marathon/",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "id": "aim-school-innovation-marathon-2026-27",
+   "url": "https://aimapp2.aim.gov.in/marathon/documents/SIMBrochureV1018122026.pdf",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027",
+    "2028",
+    "2029"
    ]
   }
  ]
