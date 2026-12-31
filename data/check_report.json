@@ -15,7 +15,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+   "error": "<urlopen error timed out>"
   },
   {
    "id": "fll-india-2026-27",
@@ -171,7 +171,7 @@
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/icso",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
@@ -180,7 +180,7 @@
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/exam-schedule",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -301,7 +301,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -311,7 +311,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -321,7 +321,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -473,7 +473,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/registration-submission/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -483,7 +483,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/faq/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027",
@@ -640,7 +640,7 @@
    "id": "navyugam-2027",
    "url": "https://navyugam.com/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2027"
    ]
@@ -686,21 +686,14 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026"
-   ]
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "id": "apple-swift-student-challenge-2027",
@@ -727,7 +720,9 @@
    "url": "https://www.sedm.in.net/page.php?name=my-discovery",
    "ok": true,
    "changed": true,
-   "years_seen": []
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "balki-robocup-hackathon-2027",
@@ -743,7 +738,7 @@
    "id": "trl-2027-season-4",
    "url": "https://propellertechnologies.in/tamilnadu-robotics-league-2027-s4/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -781,12 +776,8 @@
   {
    "id": "bharat-builds-2047-2026-27",
    "url": "https://stemmetaverse.in/stem-competitions/bharat-builds-india-2047/",
-   "ok": true,
-   "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "ok": false,
+   "error": "HTTP Error 404: Not Found"
   },
   {
    "id": "techradiance-mini-humanoid-2027",
@@ -866,8 +857,11 @@
   {
    "id": "baio-2026-27",
    "url": "https://bharatolympiads.com/faqs",
-   "ok": false,
-   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "yai-singapore-2026-27",
@@ -941,7 +935,7 @@
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/how-to-participate/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -990,7 +984,7 @@
    "id": "ignite-ai-buildathon-2026",
    "url": "https://sot.upgrad.com/events/iaib",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026",
     "2027"
@@ -1014,7 +1008,7 @@
    "id": "robo-linex-league-2-noida",
    "url": "https://roboticsir.com/competitions/robo-linex-league-20",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2026"
    ]
