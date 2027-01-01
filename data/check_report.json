@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "results": [
   {
    "id": "wro-india-2026",
@@ -15,7 +15,7 @@
    "id": "wro-india-2026",
    "url": "https://registration.wroindia.org/registration_Information.html",
    "ok": false,
-   "error": "<urlopen error timed out>"
+   "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
   },
   {
    "id": "fll-india-2026-27",
@@ -70,7 +70,7 @@
    "id": "technoxian-nrc-2026",
    "url": "https://roboclub.technoxian.com/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -144,7 +144,7 @@
    "id": "avishkaar-irc-league-2026",
    "url": "https://community.avishkaar.cc/avishkaar-league-2026",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -171,7 +171,7 @@
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/icso",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -180,7 +180,7 @@
    "id": "sof-icso-2026-27",
    "url": "https://sofworld.org/exam-schedule",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -291,7 +291,7 @@
    "id": "ifco-2026-27",
    "url": "https://iof.education/computer-olympiad",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -301,7 +301,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -311,7 +311,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/terms-conditions/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -321,7 +321,7 @@
    "id": "xrobotics-bharat-ai-challenge-2026",
    "url": "https://xrbaic.xroboticsworks.com/project-submission/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -394,7 +394,7 @@
    "id": "ito-ico-2026-27",
    "url": "https://www.indiantalent.org/olympiad-exams",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -453,7 +453,7 @@
    "id": "iba-rw-2027",
    "url": "https://www.ibacademy.in/rw2027/",
    "ok": true,
-   "changed": true,
+   "changed": false,
    "years_seen": [
     "2027"
    ]
@@ -473,7 +473,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/registration-submission/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -483,7 +483,7 @@
    "id": "global-appathon-2027",
    "url": "https://globalappathon.org/faq/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027",
@@ -514,10 +514,7 @@
    "url": "https://www.acsl.org/",
    "ok": true,
    "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "years_seen": []
   },
   {
    "id": "acsl-2026-27",
@@ -525,8 +522,7 @@
    "ok": true,
    "changed": true,
    "years_seen": [
-    "2026",
-    "2027"
+    "2026"
    ]
   },
   {
@@ -544,20 +540,14 @@
    "url": "https://www.acsl.org/get-started/divisions",
    "ok": true,
    "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "years_seen": []
   },
   {
    "id": "acsl-2026-27",
    "url": "https://www.acsl.org/get-started",
    "ok": true,
    "changed": true,
-   "years_seen": [
-    "2026",
-    "2027"
-   ]
+   "years_seen": []
   },
   {
    "id": "ccc-2027",
@@ -610,7 +600,7 @@
    "id": "usseo-hitl-2027",
    "url": "https://recf.org/online_challenge/usseo-human-in-the-loop-robotics-ai-challenge/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -686,20 +676,27 @@
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "g4c-student-challenge-2027",
    "url": "https://g4cstudentchallenge.secure-platform.com/a/page/faq",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026"
+   ]
   },
   {
    "id": "apple-swift-student-challenge-2027",
    "url": "https://developer.apple.com/swift-student-challenge/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -709,9 +706,8 @@
    "id": "apple-swift-student-challenge-2027",
    "url": "https://developer.apple.com/swift-student-challenge/eligibility/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
-    "2026",
     "2027"
    ]
   },
@@ -721,7 +717,8 @@
    "ok": true,
    "changed": true,
    "years_seen": [
-    "2026"
+    "2026",
+    "2027"
    ]
   },
   {
@@ -738,7 +735,7 @@
    "id": "trl-2027-season-4",
    "url": "https://propellertechnologies.in/tamilnadu-robotics-league-2027-s4/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -757,7 +754,7 @@
    "id": "hkico-india-2026-27",
    "url": "https://globalolympiadsacademy.com/hkico/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -776,8 +773,12 @@
   {
    "id": "bharat-builds-2047-2026-27",
    "url": "https://stemmetaverse.in/stem-competitions/bharat-builds-india-2047/",
-   "ok": false,
-   "error": "HTTP Error 404: Not Found"
+   "ok": true,
+   "changed": true,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
   },
   {
    "id": "techradiance-mini-humanoid-2027",
@@ -925,7 +926,7 @@
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -945,7 +946,7 @@
    "id": "international-scratch-olympiad-2027",
    "url": "https://scratcholympiads.in/rules-regulations/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026"
    ]
@@ -1008,9 +1009,10 @@
    "id": "robo-linex-league-2-noida",
    "url": "https://roboticsir.com/competitions/robo-linex-league-20",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
-    "2026"
+    "2026",
+    "2027"
    ]
   },
   {
@@ -1241,7 +1243,7 @@
    "id": "janhacks-2027",
    "url": "https://janhacks.github.io/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1279,7 +1281,7 @@
    "id": "frostbyte-2027",
    "url": "https://www.frostbytehacks.org/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1301,7 +1303,7 @@
    "id": "idcc-2027",
    "url": "https://digital-coding-competition.netlify.app/",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1311,7 +1313,7 @@
    "id": "idcc-2027",
    "url": "https://digital-coding-competition.netlify.app/terms",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1321,9 +1323,10 @@
    "id": "idcc-2027",
    "url": "https://digital-coding-competition.netlify.app/register",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
-    "2026"
+    "2026",
+    "2027"
    ]
   },
   {
@@ -1495,7 +1498,7 @@
    "id": "sco-coding-olympiad-spring-2027",
    "url": "https://www.schoolconnectonline.com/exam/coding",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
     "2026",
     "2027"
@@ -1505,9 +1508,8 @@
    "id": "sco-coding-olympiad-spring-2027",
    "url": "https://www.schoolconnectonline.com/olympiadexamdate.aspx",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
-    "2026",
     "2027"
    ]
   },
@@ -1515,9 +1517,8 @@
    "id": "sco-coding-olympiad-spring-2027",
    "url": "https://www.schoolconnectonline.com/OlympiadRegistration.aspx",
    "ok": true,
-   "changed": false,
+   "changed": true,
    "years_seen": [
-    "2026",
     "2027"
    ]
   },
@@ -1541,6 +1542,47 @@
     "2027",
     "2028",
     "2029"
+   ]
+  },
+  {
+   "id": "hackclub-cupid-2026-27",
+   "url": "https://cupid.hackclub.com/",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026"
+   ]
+  },
+  {
+   "id": "hackclub-cupid-2026-27",
+   "url": "https://hackclub.com/api/v1/events",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
+   ]
+  },
+  {
+   "id": "ryze-hacks-2027",
+   "url": "https://ryzehacks-27.devpost.com/",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "ryze-hacks-2027",
+   "url": "https://ryzehacks-27.devpost.com/rules",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "id": "ryze-hacks-2027",
+   "url": "https://ryzeapp.org/hackathon",
+   "ok": true,
+   "changed": false,
+   "years_seen": [
+    "2026",
+    "2027"
    ]
   }
  ]
