@@ -949,7 +949,7 @@
    "https://navyugam.com/"
   ],
   "notes": "Official page (fetched 2026-11-09, HTTP 200): 6 tracks - Autonomous Line Follower Pro (5 Oct 2027), Robo Race & Obstacle Derby (6 Oct), Robo Soccer 2v2 (7 Oct), Rubik's Cube Speedcubing (8 Oct), Drone Race & SkyStrike (11 Oct), Innovation Expo & Science Demo (12 Oct). Registration closes 48 hours before each track (earliest 2 Oct 2027) or when capacity (150 teams) is reached, so no single registration_deadline is set. Page schedule lists National Grand Finale 18 Oct 2027, but its FAQ says the final date will be communicated to registered participants; treat the finale date as unconfirmed. Ready-made robot kits are not allowed (handmade robots only). Prize pool INR 5L+ (per page); travel and lodging are the teams' own. Page does not give an organizer legal entity; verify with the organizer before paying.",
-  "last_checked": "2027-01-01"
+  "last_checked": "2027-01-02"
  },
  {
   "id": "stem-xpert-innovation-fest-2027",
@@ -2145,7 +2145,7 @@
    "https://aimapp2.aim.gov.in/marathon/documents/SIMBrochureV1018122026.pdf"
   ],
   "notes": "Official portal, submission form and brochure fetched 2026-12-31 (HTTP 200). Nationwide school-level innovation challenge launched on 29 December 2026, asking students to develop practical, technology-enabled solutions as innovative ideas or working prototypes. Both Atal Tinkering Lab (ATL) and non-ATL schools can join; no restriction on the number of teams per school. Schools or teachers register teams on the official portal. Themes: AI & Ethics, Net Zero, Precision Agriculture, One Health, and Community Well Being. Teams submit a research document and a 2-minute video by 31 January 2027. Evaluation in February 2027; top teams to be announced in March 2027. Recognition includes internship and entrepreneurship programmes and showcase opportunities; participation certificates for all participating teams. This is a broader technology innovation challenge: not every submission needs to involve coding or robotics. No separate registration deadline is stated, so registration_deadline is left unset. Confirm details on the official site.",
-  "last_checked": "2027-01-01"
+  "last_checked": "2027-01-02"
  },
  {
   "id": "hackclub-cupid-2026-27",
